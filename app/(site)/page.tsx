@@ -28,7 +28,7 @@ export default async function Home() {
               </h1>
               <p className="lede rise" style={{ "--d": ".18s" } as React.CSSProperties} dangerouslySetInnerHTML={{ __html: site.lede }} />
               <div className="cta rise" style={{ "--d": ".26s" } as React.CSSProperties}>
-                <Link className="btn" href="/content">
+                <Link className="btn" href="/work-with-me">
                   <Icon name="mail" />
                   Work with me
                 </Link>

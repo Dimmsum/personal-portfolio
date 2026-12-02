@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { statsFor, formatCount, type SocialKey } from "@/content/site";
 import { getSite } from "@/lib/content";
 import { Icon } from "@/components/Icon";
@@ -66,6 +67,10 @@ export default async function ContentPage() {
               <span className="addr">{site.email}</span>
               <CopyEmail email={site.email} />
             </div>
+            <Link className="textlink" href="/work-with-me" style={{ marginTop: 20 }}>
+              Website pricing &amp; estimator
+              <Icon name="right" />
+            </Link>
           </div>
         </div>
       </section>

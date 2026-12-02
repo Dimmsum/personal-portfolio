@@ -16,7 +16,7 @@ export function NavLinks() {
   return (
     <nav className="links" aria-label="Pages">
       {items.map(([href, label]) => {
-        const active = href === "/" ? path === "/" : path.startsWith(href);
+        const active = href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`);
         return (
           <Link key={href} href={href} aria-current={active ? "page" : undefined}>
             {label}
